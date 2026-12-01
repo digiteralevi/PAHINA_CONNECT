@@ -1,0 +1,9 @@
+{
+  "app": "connect",
+  "name": "Pahina Connect",
+  "allow": "",
+  "caches": [
+    "funnelcraft_license_ok"
+  ],
+  "help": "Paste the license key from your Pahina purchase email (Suite, Book, Orders or any Pahina app). You only do this once on each device."
+}
